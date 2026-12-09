@@ -19,3 +19,15 @@ cards:
     image: /assets/portrait_pictures/lena_strub.jpg
     function: Abteilungsleiterin (Frauen)
     contact_form: forms/people/lena_strub.yml
+
+  - name: Severin Püntener
+    cevi-name: Peanut
+    image: /assets/portrait_pictures/severin_puentener.jpg
+    function: Abteilungsleiter (Männer)
+    contact_form: forms/people/severin_puentener.yml
+
+  - name: Jérôme Fauster
+    cevi-name: Crash
+    image: /assets/portrait_pictures/jerome_fauster.jpg
+    function: Abteilungsleiter (Männer)
+    contact_form: forms/people/jerome_fauster.yml

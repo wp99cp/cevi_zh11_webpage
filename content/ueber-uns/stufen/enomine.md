@@ -54,10 +54,6 @@ Ich bin Yoda, gerne draussen, knöpfe gerne Knöpfe und Feuer machen macht mir i
 
 [[ cards :: contact/enomine_stufenleiter.yml ]]
 
-**Taifun:** <br/>
-Mein Name ist Taifun. Ich bin 23 Jahre alt. Am Cevi gefallen mir am besten die tollen Lager und unser Zusammenhalt
-untereinander.
-
 **Panda:** <br/>
 Ich bin de Panda, 21gi und gahn gern in Cevi wäg de Lager und au de interessante Samstignamitags Programm, schlechtes
 Wetter gitts ih de Cevi nöd.
