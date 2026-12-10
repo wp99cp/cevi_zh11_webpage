@@ -28,7 +28,8 @@ Anja Geiser v/o Vanille, Vorstandsmitglied<br>
 Jaël Göldi v/o Bagheera, Abteilungsleiterin<br>
 Lena Strub v/o Dava, Abteilungsleiterin<br>
 Cédric Fauster v/o Chnobli, Abteilungsleiter<br>
-Marc Bachmann v/o Taifun, Abteilungsleiter<br>
+Severin Püntener v/o Peanut, Abteilungsleiter<br>
+Jérôme Fauster v/o Crash, Abteilungsleiter<br>
 Patrick Gan v/o Tiger Ente, Kassier
 
 [Kontakt zu den Abteilungsleitern](/kontakt)

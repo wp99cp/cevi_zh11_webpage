@@ -13,7 +13,7 @@ contact_page: true
 
 Hast du Fragen rund um das Mietmaterial? Möchtest du etwas mieten? Oder benötigst du eine Auskunft von unserem Matteam?
 
-Unsere Matchefs Cédric Fauster v/o Chnobli und Marc Bachmann v/o Taifun stehen dir gerne zur Verfügung.
+Unsere Matchefs Cédric Fauster v/o Chnobli, Mattis Ruckstuhl v/o Omen und Louis Strub v/o Wäspi stehen dir gerne zur Verfügung.
 
 ### Kontakt Materialteam
 
